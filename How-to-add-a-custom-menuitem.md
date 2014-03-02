@@ -1,0 +1,20 @@
+Save the following settings to a text file, and import it via "TU Options > Settings > Import...".
+
+"Open Link in Background Tab" & "Open Link in Foreground Tab":
+```
+pref("extensions.tabutils.menu.context-openlinkintab", false);
+
+pref("extensions.tabutils.menu.context-openlinkinbackground", true);
+pref("extensions.tabutils.menu.context-openlinkinbackground.label", "Open Link in Background Tab");
+pref("extensions.tabutils.menu.context-openlinkinbackground.accesskey", "B");
+pref("extensions.tabutils.menu.context-openlinkinbackground.insertafter", "context-openlinkintab");
+pref("extensions.tabutils.menu.context-openlinkinbackground.oncommand", "var pref = 'browser.tabs.loadInBackground', loadInBackground = TU_getPref(pref);TU_setPref(pref, true);gContextMenu.openLinkInTab();TU_setPref(pref, loadInBackground);");
+pref("extensions.tabutils.css.openlinkinbackground", "#context-openlinkintab[hidden='true'] ~ #context-openlinkinbackground {display: none;}");
+
+pref("extensions.tabutils.menu.context-openlinkinforeground", true);
+pref("extensions.tabutils.menu.context-openlinkinforeground.label", "Open Link in Foreground Tab");
+pref("extensions.tabutils.menu.context-openlinkinforeground.accesskey", "F");
+pref("extensions.tabutils.menu.context-openlinkinforeground.insertafter", "context-openlinkintab");
+pref("extensions.tabutils.menu.context-openlinkinforeground.oncommand", "var pref = 'browser.tabs.loadInBackground', loadInBackground = TU_getPref(pref);TU_setPref(pref, false);gContextMenu.openLinkInTab();TU_setPref(pref, loadInBackground);");
+pref("extensions.tabutils.css.openlinkinforeground", "#context-openlinkintab[hidden='true'] ~ #context-openlinkinforeground {display: none;}");
+```
