@@ -28,3 +28,13 @@ pref("extensions.tabutils.menu.context_copyTabTitle.insertbefore", "context_copy
 pref("extensions.tabutils.menu.context_copyTabTitle.multiselected", "any");
 pref("extensions.tabutils.menu.context_copyTabTitle.oncommand", "Services.nsIClipboardHelper.copyString([tab.label for (tab of gBrowser.mContextTabs)].join('\\n'));");
 ```
+
+"Freeze Tab":
+```
+pref("extensions.tabutils.menu.context_freezeTab", true);
+pref("extensions.tabutils.menu.context_freezeTab.label", "Freeze Tab");
+pref("extensions.tabutils.menu.context_freezeTab.accesskey", "F");
+pref("extensions.tabutils.menu.context_freezeTab.insertafter", "context_lockTab");
+pref("extensions.tabutils.menu.context_freezeTab.multiselected", "any");
+pref("extensions.tabutils.menu.context_freezeTab.oncommand", "gBrowser.freezeTab(gBrowser.mContextTabs);");
+```
