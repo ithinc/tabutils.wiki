@@ -18,3 +18,13 @@ pref("extensions.tabutils.menu.context-openlinkinforeground.insertafter", "conte
 pref("extensions.tabutils.menu.context-openlinkinforeground.oncommand", "var pref = 'browser.tabs.loadInBackground', loadInBackground = TU_getPref(pref);TU_setPref(pref, false);gContextMenu.openLinkInTab();TU_setPref(pref, loadInBackground);");
 pref("extensions.tabutils.css.openlinkinforeground", "#context-openlinkintab[hidden='true'] ~ #context-openlinkinforeground {display: none;}");
 ```
+
+"Copy Tab Title":
+```
+pref("extensions.tabutils.menu.context_copyTabTitle", true);
+pref("extensions.tabutils.menu.context_copyTabTitle.label", "Copy Tab Title");
+pref("extensions.tabutils.menu.context_copyTabTitle.accesskey", "T");
+pref("extensions.tabutils.menu.context_copyTabTitle.insertbefore", "context_copyTabURL");
+pref("extensions.tabutils.menu.context_copyTabTitle.multiselected", "any");
+pref("extensions.tabutils.menu.context_copyTabTitle.oncommand", "Services.nsIClipboardHelper.copyString([tab.label for (tab of gBrowser.mContextTabs)].join('\\n'));");
+```
