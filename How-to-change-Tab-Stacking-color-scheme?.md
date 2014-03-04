@@ -1,4 +1,4 @@
-The tab stack color is selected randomly from the following 16 colors. 
+The tab stack color is selected randomly from the following 16 colors.
 The color format is: <color> [ <percentage> | <length> ] [, <color> [ <percentage> | <length> ]]*
 (See https://developer.mozilla.org/en/CSS/-moz-linear-gradient)
 
