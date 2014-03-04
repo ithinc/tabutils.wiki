@@ -16,3 +16,5 @@ pref("extensions.tabutils.shortcut.key_unstackTab.key", "U");
 pref("extensions.tabutils.shortcut.key_unstackTab.modifiers", "accel,alt");
 pref("extensions.tabutils.shortcut.key_unstackTab.oncommand", "gBrowser.unstackTabs([gBrowser.mCurrentTab]);");
 ```
+
+Note: Keyboard shortcuts can be customized using the [Customizable Shortcuts](https://addons.mozilla.org/firefox/addon/customizable-shortcuts/) extension.
