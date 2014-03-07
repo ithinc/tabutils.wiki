@@ -1,0 +1,1 @@
+Because the result of Restart Tab depends on the "Don't load tabs until selected" option in Firefox.
