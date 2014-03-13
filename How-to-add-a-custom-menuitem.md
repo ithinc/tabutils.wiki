@@ -38,3 +38,10 @@ pref("extensions.tabutils.menu.context_freezeTab.insertafter", "context_lockTab"
 pref("extensions.tabutils.menu.context_freezeTab.multiselected", "any");
 pref("extensions.tabutils.menu.context_freezeTab.oncommand", "gBrowser.freezeTab(gBrowser.mContextTabs);");
 ```
+
+"Unload Tab":
+```
+pref("extensions.tabutils.menu.context_restartTab.label", "Unload Tab");
+pref("extensions.tabutils.menu.context_restartTab.accesskey", "U");
+pref("extensions.tabutils.menu.context_restartTab.oncommand", "gBrowser._blurTab(gBrowser.mContextTab);gBrowser.restartTab(gBrowser.mContextTab);");
+```
