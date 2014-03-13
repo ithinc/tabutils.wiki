@@ -1,5 +1,24 @@
 Save the following settings to a text file, and import it via "TU Options > Settings > Import...".
 
+F2/F3/F4 for Previous/Next/Close Tab:
+```
+pref("extensions.tabutils.shortcut.key_prevTab", true);
+pref("extensions.tabutils.shortcut.key_prevTab.keycode", "VK_F2");
+pref("extensions.tabutils.shortcut.key_prevTab.modifiers", "");
+pref("extensions.tabutils.shortcut.key_prevTab.command", "Browser:PrevTab");
+
+pref("extensions.tabutils.shortcut.key_nextTab", true);
+pref("extensions.tabutils.shortcut.key_nextTab.keycode", "VK_F3");
+pref("extensions.tabutils.shortcut.key_nextTab.modifiers", "");
+pref("extensions.tabutils.shortcut.key_nextTab.command", "Browser:NextTab");
+pref("extensions.tabutils.shortcut.key_nextTab.insertbefore", "key_findAgain");
+
+pref("extensions.tabutils.shortcut.key_closeTab", true);
+pref("extensions.tabutils.shortcut.key_closeTab.keycode", "VK_F4");
+pref("extensions.tabutils.shortcut.key_closeTab.modifiers", "");
+pref("extensions.tabutils.shortcut.key_closeTab.command", "cmd_close");
+```
+
 "New Panorama Group": Ctrl+Q
 ```
 pref("extensions.tabutils.shortcut.key_newGroup", true);
