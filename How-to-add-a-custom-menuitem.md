@@ -1,7 +1,7 @@
 Save the following settings to a text file, and import it via "TU Options > Settings > Import...".
 
 "Open Link in Background Tab" & "Open Link in Foreground Tab":
-```
+```JavaScript
 pref("extensions.tabutils.menu.context-openlinkintab", false);
 
 pref("extensions.tabutils.menu.context-openlinkinbackground", true);
@@ -20,7 +20,7 @@ pref("extensions.tabutils.css.openlinkinforeground", "#context-openlinkintab[hid
 ```
 
 "Copy Tab Title":
-```
+```JavaScript
 pref("extensions.tabutils.menu.context_copyTabTitle", true);
 pref("extensions.tabutils.menu.context_copyTabTitle.label", "Copy Tab Title");
 pref("extensions.tabutils.menu.context_copyTabTitle.accesskey", "T");
@@ -30,7 +30,7 @@ pref("extensions.tabutils.menu.context_copyTabTitle.oncommand", "Services.nsICli
 ```
 
 "Freeze Tab":
-```
+```JavaScript
 pref("extensions.tabutils.menu.context_freezeTab", true);
 pref("extensions.tabutils.menu.context_freezeTab.label", "Freeze Tab");
 pref("extensions.tabutils.menu.context_freezeTab.accesskey", "F");
@@ -40,7 +40,7 @@ pref("extensions.tabutils.menu.context_freezeTab.oncommand", "gBrowser.freezeTab
 ```
 
 "Unload Tab":
-```
+```JavaScript
 pref("extensions.tabutils.menu.context_restartTab.label", "Unload Tab");
 pref("extensions.tabutils.menu.context_restartTab.accesskey", "U");
 pref("extensions.tabutils.menu.context_restartTab.oncommand", "gBrowser._blurTab(gBrowser.mContextTab);gBrowser.restartTab(gBrowser.mContextTab);");
